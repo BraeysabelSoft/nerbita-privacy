@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NERBITA Launcher | BraeysabelSoft</title>
+  <meta name="description" content="Official Privacy Policy for NERBITA Launcher by BraeysabelSoft." />
+  <link rel="canonical" href="https://braeysabelsoft.getenjoyment.net/Nerbita_launcher/Nerbita_privacy.html" />
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --header-bg: linear-gradient(135deg, #07142b 0%, #0d2f6b 60%, #114593 100%);
+      --text: #1c2434;
+      --muted: #526077;
+      --border: #dfe5f0;
+      --accent: #1565c0;
+      --accent-soft: #eaf2ff;
+      --badge-local-bg: #e6f6ec;
+      --badge-local-text: #146c3a;
+      --badge-net-bg: #fff3e0;
+      --badge-net-text: #9a4d00;
+      --radius: 14px;
+      --shadow: 0 6px 24px rgba(10, 28, 64, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header.hero {
+      background: var(--header-bg);
+      color: #ffffff;
+      padding: 40px 20px 36px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .brand-pill {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    header.hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 4vw, 2.35rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header.hero p.subtitle {
+      margin: 0 auto;
+      max-width: 640px;
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 20px;
+      margin-top: 20px;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .meta-strip span strong {
+      color: #ffffff;
+    }
+
+    main.container {
+      max-width: 860px;
+      margin: -18px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 28px;
+      margin-bottom: 20px;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px 24px;
+      margin-bottom: 20px;
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 18px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.92rem;
+    }
+
+    .toc-grid a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .toc-grid a:hover {
+      text-decoration: underline;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.32rem;
+      color: #0d2244;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--accent-soft);
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.04rem;
+      color: #16325c;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      word-break: break-word;
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      min-width: 540px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #f0f4fb;
+      color: #0d2244;
+      font-weight: 600;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+      background: #f0f3f8;
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: #1d3557;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-local {
+      background: var(--badge-local-bg);
+      color: var(--badge-local-text);
+    }
+
+    .badge-net {
+      background: var(--badge-net-bg);
+      color: var(--badge-net-text);
+    }
+
+    footer {
+      max-width: 860px;
+      margin: 0 auto 40px;
+      padding: 0 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px 18px;
+      }
+      header.hero {
+        padding: 32px 16px 30px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      header.hero {
+        background: #0d2244 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .card, .toc {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-pill">BraeysabelSoft</div>
+      <h1>Privacy Policy — NERBITA Launcher</h1>
+      <p class="subtitle">
+        How NERBITA Launcher handles, processes, and protects your information across your Android device and connected services.
+      </p>
+      <div class="meta-strip">
+        <span><strong>Effective Date:</strong> November 29, 2026</span>
+        <span><strong>Application:</strong> NERBITA Launcher (<code>com.orbitallauncher</code>)</span>
+        <span><strong>Contact:</strong> <a href="mailto:BraeysabelSoft.Inc@gmail.com" style="color:#b8dcff;">BraeysabelSoft.Inc@gmail.com</a></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Quick Summary & Table of Contents -->
+    <nav class="toc" aria-label="Table of Contents">
+      <div class="toc-title">Contents</div>
+      <ol class="toc-grid">
+        <li><a href="#overview">1. Overview &amp; Scope</a></li>
+        <li><a href="#info-collected">2. Information Collected &amp; Transmitted</a></li>
+        <li><a href="#local-processing">3. On-Device Only Processing</a></li>
+        <li><a href="#advertising-analytics">4. Advertising &amp; Analytics</a></li>
+        <li><a href="#photos-notifications">5. Photos, Notifications &amp; Accessibility</a></li>
+        <li><a href="#permissions">6. Android Permissions Overview</a></li>
+        <li><a href="#third-party">7. Third-Party Services &amp; Data Sharing</a></li>
+        <li><a href="#retention">8. Data Retention &amp; Deletion</a></li>
+        <li><a href="#security">9. Data Security</a></li>
+        <li><a href="#choices">10. Your Privacy Controls</a></li>
+        <li><a href="#children">11. Children's Privacy</a></li>
+        <li><a href="#changes-contact">12. Changes &amp; Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <!-- 1. Overview -->
+    <section id="overview" class="card">
+      <h2>1. Overview &amp; Scope</h2>
+      <p>
+        This Privacy Policy explains how <strong>BraeysabelSoft</strong> ("we," "us," or "our") handles information in connection with the <strong>NERBITA Launcher</strong> Android application (package ID: <code>com.orbitallauncher</code>), distributed worldwide through Google Play.
+      </p>
+      <p>
+        NERBITA Launcher is designed as an on-device Android home screen launcher. We do <strong>not</strong> require you to create an account, and we do <strong>not</strong> sell your personal information. Most launcher features—including your installed apps, folders, photos, custom themes, notifications, and Lock Phone PIN—are processed strictly locally on your device.
+      </p>
+      <div class="callout">
+        <strong>Summary:</strong> Information leaves your device only for (1) 15-day Pro trial verification, Pro license activation, and Google Play purchase synchronization, (2) optional live weather and city lookups, (3) Google Mobile Ads (AdMob) banner advertising in the Free version, and (4) standard Google Play services (Billing and In-App Updates).
+      </div>
+    </section>
+
+    <!-- 2. Information Collected & Transmitted -->
+    <section id="info-collected" class="card">
+      <h2>2. Information Collected &amp; Transmitted</h2>
+      <p>
+        Depending on the features you use, NERBITA Launcher collects and transmits the following categories of information:
+      </p>
+
+      <h3>2.1 Licensing, 15-Day Trial, and Device Identification</h3>
+      <p>
+        To administer the 15-day Pro trial, verify Pro entitlements, enforce the 2-device license limit, and restore Pro access after reinstallation, the app communicates with our licensing endpoint (<code>braeysabelsoft.getenjoyment.net</code>):
+      </p>
+      <ul>
+        <li>
+          <strong>Hashed Device Signature:</strong> A deterministic 32-character SHA-256 hash derived from Android's app-scoped <code>Settings.Secure.ANDROID_ID</code> combined with an application namespace. We do not transmit raw <code>ANDROID_ID</code>, IMEI, hardware serial numbers, or telephony identifiers.
+        </li>
+        <li>
+          <strong>Device Manufacturer &amp; Model:</strong> Basic hardware model information (such as <code>Build.MANUFACTURER</code> and <code>Build.MODEL</code>), recorded with trial/Pro status and displayed in second-device authorization alerts.
+        </li>
+        <li>
+          <strong>Trial Activation &amp; Status Records:</strong> Installation date/time and trial/Pro status flag (<code>Not_Pro</code> or <code>Turned_Pro</code>) used to calculate your 15-day trial period.
+        </li>
+        <li>
+          <strong>Email Address (User-Provided):</strong> Collected only when you enter an email address or choose an account via Android's Account Chooser during Pro purchase or Product Key activation. NERBITA Launcher does not request <code>GET_ACCOUNTS</code> or <code>READ_CONTACTS</code> permissions.
+        </li>
+        <li>
+          <strong>One-Time Passwords (OTP):</strong> When activating a license via email verification, a temporary 6-digit numeric OTP is generated on our server (valid for 5 minutes) and emailed to your address.
+        </li>
+        <li>
+          <strong>Google Play Purchase Tokens &amp; Product Keys:</strong> When you purchase or restore <em>NERBITA Launcher Pro</em> (<code>nerbita_pro_lifetime</code>), the Google Play purchase token and assigned Product Key are synchronized with our licensing server to activate Pro and support up to two devices.
+        </li>
+        <li>
+          <strong>Two-Device Shared Key Authorization Alerts:</strong> If a second device using a different email address activates an existing Product Key, we email the original Product Key owner with the requesting email address, device model, Product Key, and signed <strong>Yes / No</strong> links so the owner can approve or revoke Pro access on that second device.
+        </li>
+      </ul>
+      <p>
+        <strong>Voluntary Developer Tips:</strong> Optional consumable coffee tips (<code>tip_small_coffee</code>, <code>tip_medium_coffee</code>, <code>tip_large_coffee</code>, <code>tip_miracle_coffee</code>) are processed and consumed directly through Google Play Billing and are not transmitted to our licensing server.
+      </p>
+
+      <h3>2.2 Optional Weather &amp; Approximate Location Data</h3>
+      <p>
+        If you use the Weather widget and grant foreground approximate location permission (<code>ACCESS_COARSE_LOCATION</code>), NERBITA Launcher obtains your approximate coordinates (rounded to 4 decimal places) to fetch current weather conditions from <strong>Open-Meteo</strong> and resolve your city name via Android's built-in <strong>Geocoder</strong> (falling back to <strong>BigDataCloud</strong> reverse geocoding only if the device Geocoder is unavailable).
+      </p>
+      <p>
+        Alternatively, you may skip location permission and manually select or search for a city; in that case, only your typed city search query or selected city coordinates are sent to Open-Meteo. NERBITA Launcher does <strong>not</strong> request precise GPS location (<code>ACCESS_FINE_LOCATION</code>) or background location access.
+      </p>
+    </section>
+
+    <!-- 3. Local Processing -->
+    <section id="local-processing" class="card">
+      <h2>3. Information Processed Strictly Locally on Your Device</h2>
+      <p>
+        The following information is processed exclusively on your device (in temporary memory or private internal app storage) and is <strong>never transmitted</strong> to BraeysabelSoft or external servers:
+      </p>
+      <ul>
+        <li>
+          <strong>Installed Apps &amp; Launcher Layout:</strong> Package names, app labels, icons, category assignments, custom folders, favorites dock, hidden Menu Button app lists, and clock-excluded app lists.
+        </li>
+        <li>
+          <strong>App Usage Statistics (Optional):</strong> If you grant Usage Access (<code>PACKAGE_USAGE_STATS</code>), foreground app usage is evaluated locally to populate the Recent Apps panel, hide the floating Menu Button while selected apps are open, and suppress the idle clock/screensaver during games, maps, or excluded apps.
+        </li>
+        <li>
+          <strong>Lock Phone PIN &amp; Biometric Authentication:</strong> Your optional 6-digit Lock Phone PIN is hashed locally using <code>PBKDF2WithHmacSHA256</code> (100,000 iterations with a random salt) and encrypted with Android Keystore. Biometric unlocking uses Android's system <code>BiometricPrompt</code>; NERBITA Launcher never receives or stores your raw fingerprint or face data. Lock security credentials are explicitly excluded from backups.
+        </li>
+        <li>
+          <strong>Local Backups (<code>.ner</code> Archives):</strong> Android Cloud Auto Backup is disabled (<code>android:allowBackup="false"</code>). When you manually export a backup, NERBITA Launcher writes a <code>.ner</code> archive locally to your device's Downloads folder (<code>Nerbita_Backup/</code>). The app does not upload backups to any cloud service.
+        </li>
+        <li>
+          <strong>Local Crash-Recovery Journals:</strong> Our startup recovery guard writes local transaction and Safe Mode recovery files strictly inside app-private storage so the launcher can recover from interrupted operations. No crash logs are sent off-device.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. Advertising & Analytics -->
+    <section id="advertising-analytics" class="card">
+      <h2>4. Advertising &amp; Analytics</h2>
+
+      <h3>4.1 Advertising (Google AdMob — Free Version)</h3>
+      <p>
+        NERBITA Launcher integrates the <strong>Google Mobile Ads SDK</strong> (<code>com.google.android.gms:play-services-ads</code>) to display an anchored adaptive banner advertisement inside the Settings panel for Free-tier users. Pro users and active 15-day Trial users do not see the Settings banner.
+      </p>
+      <ul>
+        <li>
+          The Google Mobile Ads SDK is initialized when the app starts and includes the standard Android Advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>).
+        </li>
+        <li>
+          NERBITA Launcher does not directly read or store your Advertising ID in our own code or servers. However, Google Mobile Ads may automatically collect and process your Advertising ID, IP address, device and OS details, app information, and ad interaction or diagnostic data to deliver, measure, and prevent fraud on ads.
+        </li>
+        <li>
+          By default, ad requests use Google Mobile Ads' standard request configuration, which may serve personalized or non-personalized ads depending on your Android device's ad settings and applicable regional controls. You can limit ad personalization or reset/delete your Advertising ID in your Android device settings (<em>Settings &gt; Google &gt; Ads</em>).
+        </li>
+      </ul>
+
+      <h3>4.2 Analytics &amp; Crash Reporting</h3>
+      <p>
+        NERBITA Launcher does <strong>not</strong> include Firebase Analytics, Google Analytics, Firebase Crashlytics, or any other third-party behavioral analytics, tracking, or crash-reporting SDKs.
+      </p>
+    </section>
+
+    <!-- 5. Photos, Notifications & Accessibility -->
+    <section id="photos-notifications" class="card">
+      <h2>5. Photos, Notifications &amp; Accessibility Service</h2>
+
+      <h3>5.1 Photos, Wallpapers, and Custom Icons</h3>
+      <p>
+        When you choose images for <strong>Fav Photos</strong>, custom wallpapers, custom Menu Button icons, or custom themes using Android's system picker, NERBITA Launcher copies your selected images into app-private internal storage on your device (<code>Fav_photo/</code>, <code>wallpapers/</code>, and <code>menu_icons/</code>).
+      </p>
+      <p>
+        Your photos and images remain strictly on your device and are <strong>never uploaded</strong> to any external server. If you manually create a local <code>.ner</code> backup archive, your selected wallpapers, custom icons, and Fav Photos are included inside that local archive on your device.
+      </p>
+
+      <h3>5.2 Notification Listener Service &amp; Notification Bubbles</h3>
+      <p>
+        If you optionally grant <strong>Notification Access</strong>, NERBITA Launcher's <code>OrbitalNotificationListenerService</code> receives active notification metadata (app package name, app name, notification title, message text, timestamp, and launch intent) to display temporary floating notification bubbles and badge counts around the Menu Button.
+      </p>
+      <p>
+        Notification data is held <strong>strictly in volatile memory (RAM)</strong> while bubbles are active (up to 30 seconds or until tapped/dismissed). Notification titles and message contents are <strong>never saved to disk</strong> and <strong>never transmitted</strong> off your device.
+      </p>
+
+      <h3>5.3 Accessibility Service Disclosure (Optional)</h3>
+      <p>
+        If you optionally enable NERBITA Launcher's <strong>Accessibility Service</strong> (<code>OrbitalAccessibilityService</code>), it is used solely for three on-device launcher convenience features:
+      </p>
+      <ol>
+        <li>Detecting on-screen keyboard bounds so the floating Menu Button automatically moves above the keyboard without blocking typing.</li>
+        <li>Identifying the active foreground app package name so overlays and idle screensavers stay out of the way of protected apps.</li>
+        <li>Capturing a full-display screenshot only when you explicitly trigger the screenshot action, saving the image directly to your device gallery.</li>
+      </ol>
+      <p>
+        The Accessibility Service does <strong>not</strong> read typed text, passwords, form inputs, or personal screen content, does <strong>not</strong> perform actions on your behalf without your trigger, and does <strong>not</strong> transmit any data off your device.
+      </p>
+    </section>
+
+    <!-- 6. Permissions -->
+    <section id="permissions" class="card">
+      <h2>6. Android Permissions Overview</h2>
+      <p>
+        The table below summarizes the permissions and special system accesses declared by NERBITA Launcher and how each is used:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission / Access</th>
+              <th>Purpose in NERBITA Launcher</th>
+              <th>Data Handling</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>QUERY_ALL_PACKAGES</code></td>
+              <td>Discover, categorize, search, and launch installed apps as a Home launcher.</td>
+              <td><span class="badge badge-local">On-Device Only</span></td>
+            </tr>
+            <tr>
+              <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+              <td>Licensing/trial sync, email relay, optional weather lookups, Google Play services, and Free-tier AdMob banner.</td>
+              <td><span class="badge badge-net">Network</span></td>
+            </tr>
+            <tr>
+              <td><code>ACCESS_COARSE_LOCATION</code></td>
+              <td>Optional foreground approximate location for the Weather widget.</td>
+              <td><span class="badge badge-net">Weather APIs</span></td>
+            </tr>
+            <tr>
+              <td><code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code> (&le;API 32)</td>
+              <td>Import user-selected photos for Fav Photos, custom wallpapers, themes, and Menu Button icons.</td>
+              <td><span class="badge badge-local">On-Device Only</span></td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Display the required low-priority foreground service notification for Always Show in Front mode.</td>
+              <td><span class="badge badge-local">On-Device Only</span></td>
+            </tr>
+            <tr>
+              <td><code>PACKAGE_USAGE_STATS</code></td>
+              <td>Optional: Recent Apps panel, hiding Menu Button for chosen apps, and suppressing idle clock over excluded apps.</td>
+              <td><span class="badge badge-local">On-Device Only</span></td>
+            </tr>
+            <tr>
+              <td><code>SYSTEM_ALERT_WINDOW</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
+              <td>Display the optional floating Menu Button and quick-access panels over other apps.</td>
+              <td><span class="badge badge-local">On-Device Only</span></td>
+            </tr>
+            <tr>
+              <td><code>BIND_NOTIFICATION_LISTENER_SERVICE</code></td>
+              <td>Optional: Display temporary 30-second floating notification bubbles in RAM.</td>
+              <td><span class="badge badge-local">RAM Only</span></td>
+            </tr>
+            <tr>
+              <td><code>BIND_ACCESSIBILITY_SERVICE</code></td>
+              <td>Optional: Keyboard avoidance, foreground protected-app detection, and user-triggered screenshots.</td>
+              <td><span class="badge badge-local">On-Device Only</span></td>
+            </tr>
+            <tr>
+              <td><code>USE_BIOMETRIC</code></td>
+              <td>Optional: Unlock Lock Phone or recover Lock Phone PIN via Android BiometricPrompt.</td>
+              <td><span class="badge badge-local">On-Device Only</span></td>
+            </tr>
+            <tr>
+              <td><code>SET_WALLPAPER</code> &amp; <code>REQUEST_DELETE_PACKAGES</code></td>
+              <td>Apply user-chosen wallpapers and open Android's uninstall confirmation dialog when requested.</td>
+              <td><span class="badge badge-local">On-Device Only</span></td>
+            </tr>
+            <tr>
+              <td><code>AD_ID</code> (SDK-merged)</td>
+              <td>Merged automatically by Google Mobile Ads SDK for Free-tier banner ad delivery.</td>
+              <td><span class="badge badge-net">Google AdMob</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7. Third-Party Services -->
+    <section id="third-party" class="card">
+      <h2>7. Third-Party Services &amp; Data Sharing</h2>
+      <p>
+        We do not sell, rent, or trade your personal information. Data is shared only with the following service providers strictly as needed to operate the features described in this policy:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service / Provider</th>
+              <th>Provider Type</th>
+              <th>Data Received &amp; Trigger</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google AdMob</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
+              <td>Google</td>
+              <td>Advertising ID, IP address, device/app info, ad interactions (automatic SDK init &amp; Free-tier Settings banner).</td>
+              <td>Serve banner ads in the Free version.</td>
+            </tr>
+            <tr>
+              <td><strong>Google Play Billing</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
+              <td>Google</td>
+              <td>Purchase status &amp; transaction info managed by Google Play (startup check &amp; user purchase/tip actions).</td>
+              <td>Process Pro upgrades, restorations, and voluntary coffee tips.</td>
+            </tr>
+            <tr>
+              <td><strong>Google Play In-App Updates</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
+              <td>Google</td>
+              <td>App package name &amp; version code (automatic update availability check).</td>
+              <td>Notify users of newer app releases.</td>
+            </tr>
+            <tr>
+              <td><strong>Google Apps Script Email Relay</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
+              <td>Google (Developer Script)</td>
+              <td>Recipient email address, subject, and transactional message body (only on user-initiated OTP, Pro purchase, or 2nd-device alert).</td>
+              <td>Deliver OTP codes, Product Keys, and owner authorization alert emails.</td>
+            </tr>
+            <tr>
+              <td><strong>AwardSpace Hosting</strong><br />(<code>braeysabelsoft.getenjoyment.net</code>)</td>
+              <td>Third-Party Web Host (Developer Backend)</td>
+              <td>Hashed device signature, device model, user email (when provided), Play purchase token, Product Key, OTP, and standard HTTP request metadata (startup sync &amp; licensing actions).</td>
+              <td>15-day trial tracking, Pro license activation, 2-device enforcement, and revocation.</td>
+            </tr>
+            <tr>
+              <td><strong>Open-Meteo</strong><br /><a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener noreferrer">Terms &amp; Privacy</a></td>
+              <td>Third-Party (Non-Google)</td>
+              <td>Approximate latitude/longitude (4 decimals) or city search text, plus standard HTTP IP metadata (weather refresh or city search).</td>
+              <td>Live weather forecasts and city lookup.</td>
+            </tr>
+            <tr>
+              <td><strong>BigDataCloud</strong><br /><a href="https://www.bigdatacloud.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
+              <td>Third-Party (Non-Google)</td>
+              <td>Approximate latitude/longitude (4 decimals) and IP metadata (fallback only if Android's built-in Geocoder fails).</td>
+              <td>Resolve coordinates to a city name for the Weather widget.</td>
+            </tr>
+            <tr>
+              <td><strong>Android System Geocoder</strong></td>
+              <td>Device OS / Google Play Services</td>
+              <td>Approximate latitude/longitude (when resolving city name for Weather).</td>
+              <td>Convert device coordinates to local city name.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 8. Retention & Deletion -->
+    <section id="retention" class="card">
+      <h2>8. Data Retention &amp; Deletion Requests</h2>
+      <ul>
+        <li>
+          <strong>On-Device Data:</strong> Launcher settings, custom themes, wallpapers, Fav Photos, weather cache, and local vaults remain on your device until you delete them, clear the app's storage, or uninstall NERBITA Launcher. Local <code>.ner</code> backups in your Downloads folder remain until you delete them.
+        </li>
+        <li>
+          <strong>Notifications:</strong> Held solely in temporary RAM and discarded within 30 seconds (bubble expiration), when dismissed, or when the app closes.
+        </li>
+        <li>
+          <strong>OTP Verification Codes:</strong> Temporary server OTP files expire after 5 minutes and are deleted upon successful verification, expiration check, or 5 failed attempts.
+        </li>
+        <li>
+          <strong>Licensing &amp; Trial Records:</strong> Device signatures, trial timestamps, and Pro license records (including associated email addresses and purchase tokens) are retained on our licensing server for as long as needed to honor lifetime Pro entitlements, support 2-device activation/restoration, and prevent repeat 15-day trials. If an original owner clicks <strong>NO</strong> on a second-device authorization email, that second device signature and secondary email are removed from the license record.
+        </li>
+      </ul>
+      <p>
+        <strong>Requesting Deletion:</strong> You may request access to or deletion of your email address, device signature, or licensing/trial records stored on our licensing server at any time by emailing <a href="mailto:BraeysabelSoft.Inc@gmail.com">BraeysabelSoft.Inc@gmail.com</a> with your registered email address or Product Key. Please note that deleting a Pro license record may remove automatic server-based Pro restoration for that device.
+      </p>
+    </section>
+
+    <!-- 9. Data Security -->
+    <section id="security" class="card">
+      <h2>9. Data Security</h2>
+      <p>
+        We implement practical technical safeguards in NERBITA Launcher, including:
+      </p>
+      <ul>
+        <li>HTTPS encryption by default for network traffic (<code>usesCleartextTraffic="false"</code> globally, with HTTPS used for Open-Meteo, BigDataCloud, Google Play, Google Apps Script, and our primary licensing endpoint).</li>
+        <li>One-way SHA-256 hashing of <code>ANDROID_ID</code> with an application namespace before generating device signatures.</li>
+        <li>Local <code>PBKDF2WithHmacSHA256</code> hashing (100,000 iterations with random salt) and Android Keystore encryption for Lock Phone PINs, excluded from backups.</li>
+        <li>HMAC-SHA256 signing for local Pro vaults and one-click second-device authorization links.</li>
+        <li>Strict path-traversal, file-size, and compression-ratio validation when importing local <code>.ner</code> backup archives.</li>
+        <li>Disabled Android Cloud Auto Backup (<code>allowBackup="false"</code>) so app-private files are not automatically copied to external cloud backups.</li>
+      </ul>
+      <p>
+        No method of electronic transmission or storage is completely impenetrable, and we cannot guarantee absolute security.
+      </p>
+    </section>
+
+    <!-- 10. Your Privacy Controls -->
+    <section id="choices" class="card">
+      <h2>10. Your Privacy Controls</h2>
+      <ul>
+        <li><strong>Permissions:</strong> You can grant, deny, or revoke optional permissions (Location, Photos, Notifications, Usage Access, Accessibility, Overlay, Biometrics) at any time in your Android device Settings.</li>
+        <li><strong>Weather Location:</strong> You may deny location access and select a manual city in NERBITA Launcher Settings, or disable the weather widget.</li>
+        <li><strong>Ad Personalization:</strong> You can manage or opt out of personalized ads and reset or delete your Android Advertising ID in your device's Google Ads settings.</li>
+        <li><strong>Second-Device Revocation:</strong> If someone uses your Product Key on a second device without your permission, click the <strong>NO</strong> link in the authorization alert email to immediately revoke that device's Pro access.</li>
+        <li><strong>Local Data Removal:</strong> Clearing app storage or uninstalling NERBITA Launcher removes all app-private data from your device.</li>
+      </ul>
+    </section>
+
+    <!-- 11. Children's Privacy -->
+    <section id="children" class="card">
+      <h2>11. Children's Privacy</h2>
+      <p>
+        NERBITA Launcher is intended for a general audience and is <strong>not</strong> specifically designed or directed toward children under the age of 13 (or the applicable minimum age in your jurisdiction). We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through our licensing or support channels, please contact us at <a href="mailto:BraeysabelSoft.Inc@gmail.com">BraeysabelSoft.Inc@gmail.com</a> so we can review and delete it.
+      </p>
+    </section>
+
+    <!-- 12. International Users, Changes & Contact -->
+    <section id="changes-contact" class="card">
+      <h2>12. International Users, Policy Updates &amp; Contact Us</h2>
+      <p>
+        <strong>International Distribution:</strong> NERBITA Launcher is distributed worldwide via Google Play. When you use features that connect to the internet (such as licensing, weather, email delivery, or Google services), your information may be processed on servers located outside your country of residence.
+      </p>
+      <p>
+        <strong>Changes to This Policy:</strong> We may update this Privacy Policy from time to time to reflect changes in NERBITA Launcher's features, third-party integrations, or legal requirements. Any updates will be published at this URL with a revised Effective Date:
+        <br />
+        <a href="https://braeysabelsoft.getenjoyment.net/Nerbita_launcher/Nerbita_privacy.html">https://braeysabelsoft.getenjoyment.net/Nerbita_launcher/Nerbita_privacy.html</a>
+      </p>
+      <p>
+        <strong>Contact Us:</strong> If you have questions about this Privacy Policy, NERBITA Launcher's data practices, or would like to submit a data access or deletion request, please contact:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> BraeysabelSoft</li>
+        <li><strong>Application:</strong> NERBITA Launcher</li>
+        <li><strong>Privacy Contact Email:</strong> <a href="mailto:BraeysabelSoft.Inc@gmail.com">BraeysabelSoft.Inc@gmail.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 BraeysabelSoft &mdash; NERBITA Launcher Privacy Policy
+  </footer>
+</body>
+</html>
