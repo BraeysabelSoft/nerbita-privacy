@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — NERBITA Launcher | BraeysabelSoft</title>
   <meta name="description" content="Official Privacy Policy for NERBITA Launcher by BraeysabelSoft." />
-  <link rel="canonical" href="https://braeysabelsoft.getenjoyment.net/Nerbita_launcher/Nerbita_privacy.html" />
+  <link rel="canonical" href="https://braeysabelsoft.github.io/nerbita-privacy/Nerbita_privacy.html" />
   <style>
     :root {
       --bg: #f5f7fb;
@@ -292,7 +292,7 @@
         How NERBITA Launcher handles, processes, and protects your information across your Android device and connected services.
       </p>
       <div class="meta-strip">
-        <span><strong>Effective Date:</strong> November 29, 2026</span>
+        <span><strong>Effective Date:</strong> December 2, 2026</span>
         <span><strong>Application:</strong> NERBITA Launcher (<code>com.orbitallauncher</code>)</span>
         <span><strong>Contact:</strong> <a href="mailto:BraeysabelSoft.Inc@gmail.com" style="color:#b8dcff;">BraeysabelSoft.Inc@gmail.com</a></span>
       </div>
@@ -329,7 +329,7 @@
         NERBITA Launcher is designed as an on-device Android home screen launcher. We do <strong>not</strong> require you to create an account, and we do <strong>not</strong> sell your personal information. Most launcher features—including your installed apps, folders, photos, custom themes, notifications, and Lock Phone PIN—are processed strictly locally on your device.
       </p>
       <div class="callout">
-        <strong>Summary:</strong> Information leaves your device only for (1) 15-day Pro trial verification, Pro license activation, and Google Play purchase synchronization, (2) optional live weather and city lookups, (3) Google Mobile Ads (AdMob) banner advertising in the Free version, and (4) standard Google Play services (Billing and In-App Updates).
+        <strong>Summary:</strong> Information leaves your device only for (1) 15-day Pro trial verification, Pro license activation, and Google Play purchase verification and synchronization, (2) transactional licensing emails (OTP verification codes, Product Keys, and second-device authorization alerts), (3) optional live weather and city lookups, (4) Google Mobile Ads (AdMob) banner advertising in the Free version, and (5) standard Google Play services (Billing and In-App Updates).
       </div>
     </section>
 
@@ -340,9 +340,9 @@
         Depending on the features you use, NERBITA Launcher collects and transmits the following categories of information:
       </p>
 
-      <h3>2.1 Licensing, 15-Day Trial, and Device Identification</h3>
+      <h3>2.1 Licensing, 15-Day Trial, Google Play Purchase Verification, and Device Identification</h3>
       <p>
-        To administer the 15-day Pro trial, verify Pro entitlements, enforce the 2-device license limit, and restore Pro access after reinstallation, the app communicates with our licensing endpoint (<code>braeysabelsoft.getenjoyment.net</code>):
+        To administer the 15-day Pro trial, verify Pro entitlements, enforce the 2-device license limit, and restore Pro access after reinstallation, the app communicates with our licensing backend hosted on <strong>HelioHost</strong> (<code>https://braeysabelsoft.helioho.st</code>) on app startup, periodically when resuming the launcher, and during user-initiated licensing actions:
       </p>
       <ul>
         <li>
@@ -352,19 +352,19 @@
           <strong>Device Manufacturer &amp; Model:</strong> Basic hardware model information (such as <code>Build.MANUFACTURER</code> and <code>Build.MODEL</code>), recorded with trial/Pro status and displayed in second-device authorization alerts.
         </li>
         <li>
-          <strong>Trial Activation &amp; Status Records:</strong> Installation date/time and trial/Pro status flag (<code>Not_Pro</code> or <code>Turned_Pro</code>) used to calculate your 15-day trial period.
+          <strong>Installation, Trial Activation &amp; Status Records:</strong> Initial installation date/time, trial timestamp, and entitlement status flags (such as <code>Not_Pro</code>, <code>Turned_Pro</code>, or tester reward status) used to calculate your 15-day trial period accurately across reinstalls and synchronize entitlement changes.
         </li>
         <li>
           <strong>Email Address (User-Provided):</strong> Collected only when you enter an email address or choose an account via Android's Account Chooser during Pro purchase or Product Key activation. NERBITA Launcher does not request <code>GET_ACCOUNTS</code> or <code>READ_CONTACTS</code> permissions.
         </li>
         <li>
-          <strong>One-Time Passwords (OTP):</strong> When activating a license via email verification, a temporary 6-digit numeric OTP is generated on our server (valid for 5 minutes) and emailed to your address.
+          <strong>One-Time Passwords (OTP):</strong> When verifying an email address for license activation or protected Pro account actions, a temporary 6-digit numeric OTP is generated on our server (valid for 5 minutes) and emailed to your address.
         </li>
         <li>
-          <strong>Google Play Purchase Tokens &amp; Product Keys:</strong> When you purchase or restore <em>NERBITA Launcher Pro</em> (<code>nerbita_pro_lifetime</code>), the Google Play purchase token and assigned Product Key are synchronized with our licensing server to activate Pro and support up to two devices.
+          <strong>Google Play Billing &amp; Purchase Verification:</strong> All Pro upgrades (<em>NERBITA Launcher Pro</em>, SKU <code>nerbita_pro_lifetime</code>) are processed by Google Play Billing; BraeysabelSoft never receives your credit card or payment account details. After a purchase or restoration, NERBITA Launcher transmits the Google Play purchase token (and assigned Product Key, if applicable) to our HelioHost licensing server, which verifies purchase validity and order/refund status with Google Play, acknowledges the entitlement, assigns or restores your Product Key for up to two devices, and revokes entitlements if a purchase is refunded or voided.
         </li>
         <li>
-          <strong>Two-Device Shared Key Authorization Alerts:</strong> If a second device using a different email address activates an existing Product Key, we email the original Product Key owner with the requesting email address, device model, Product Key, and signed <strong>Yes / No</strong> links so the owner can approve or revoke Pro access on that second device.
+          <strong>Two-Device Shared Key Authorization Alerts:</strong> If a second device using a different email address activates an existing Product Key, we email the original Product Key owner with the requesting email address, device model, Product Key reference, and signed <strong>Yes / No</strong> links so the owner can approve or revoke Pro access on that second device.
         </li>
       </ul>
       <p>
@@ -394,7 +394,7 @@
           <strong>App Usage Statistics (Optional):</strong> If you grant Usage Access (<code>PACKAGE_USAGE_STATS</code>), foreground app usage is evaluated locally to populate the Recent Apps panel, hide the floating Menu Button while selected apps are open, and suppress the idle clock/screensaver during games, maps, or excluded apps.
         </li>
         <li>
-          <strong>Lock Phone PIN &amp; Biometric Authentication:</strong> Your optional 6-digit Lock Phone PIN is hashed locally using <code>PBKDF2WithHmacSHA256</code> (100,000 iterations with a random salt) and encrypted with Android Keystore. Biometric unlocking uses Android's system <code>BiometricPrompt</code>; NERBITA Launcher never receives or stores your raw fingerprint or face data. Lock security credentials are explicitly excluded from backups.
+          <strong>Lock Phone PIN &amp; Biometric / Device Credential Authentication:</strong> Your optional 6-digit Lock Phone PIN is hashed locally using <code>PBKDF2WithHmacSHA256</code> (100,000 iterations with a random salt) and encrypted with Android Keystore. Biometric or device-credential prompts (Android's system <code>BiometricPrompt</code>) are used locally to unlock Lock Phone, recover your Lock Phone PIN, or reveal your hidden Device ID and Product Key in Settings; NERBITA Launcher never receives or stores your raw fingerprint, face, or device credential data. Lock security credentials are explicitly excluded from backups.
         </li>
         <li>
           <strong>Local Backups (<code>.ner</code> Archives):</strong> Android Cloud Auto Backup is disabled (<code>android:allowBackup="false"</code>). When you manually export a backup, NERBITA Launcher writes a <code>.ner</code> archive locally to your device's Downloads folder (<code>Nerbita_Backup/</code>). The app does not upload backups to any cloud service.
@@ -488,7 +488,7 @@
             </tr>
             <tr>
               <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
-              <td>Licensing/trial sync, email relay, optional weather lookups, Google Play services, and Free-tier AdMob banner.</td>
+              <td>Licensing/trial sync, transactional email delivery, optional weather lookups, Google Play services, and Free-tier AdMob banner.</td>
               <td><span class="badge badge-net">Network</span></td>
             </tr>
             <tr>
@@ -528,7 +528,7 @@
             </tr>
             <tr>
               <td><code>USE_BIOMETRIC</code></td>
-              <td>Optional: Unlock Lock Phone or recover Lock Phone PIN via Android BiometricPrompt.</td>
+              <td>Optional: Unlock Lock Phone, recover Lock Phone PIN, or reveal hidden Device ID / Product Key in Settings via Android BiometricPrompt.</td>
               <td><span class="badge badge-local">On-Device Only</span></td>
             </tr>
             <tr>
@@ -570,10 +570,10 @@
               <td>Serve banner ads in the Free version.</td>
             </tr>
             <tr>
-              <td><strong>Google Play Billing</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
+              <td><strong>Google Play Billing &amp; Developer API</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
               <td>Google</td>
-              <td>Purchase status &amp; transaction info managed by Google Play (startup check &amp; user purchase/tip actions).</td>
-              <td>Process Pro upgrades, restorations, and voluntary coffee tips.</td>
+              <td>Purchase status, purchase tokens, and transaction metadata managed by Google Play (startup check, user purchase/tip actions, and server-side purchase/revocation verification).</td>
+              <td>Process Pro upgrades, verify/restore entitlements, handle refunds/voids, and process voluntary coffee tips.</td>
             </tr>
             <tr>
               <td><strong>Google Play In-App Updates</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
@@ -582,16 +582,22 @@
               <td>Notify users of newer app releases.</td>
             </tr>
             <tr>
-              <td><strong>Google Apps Script Email Relay</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
-              <td>Google (Developer Script)</td>
-              <td>Recipient email address, subject, and transactional message body (only on user-initiated OTP, Pro purchase, or 2nd-device alert).</td>
-              <td>Deliver OTP codes, Product Keys, and owner authorization alert emails.</td>
+              <td><strong>Brevo Transactional Email API</strong><br /><a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
+              <td>Third-Party Email Service (Server-Side)</td>
+              <td>Recipient email address, subject, and transactional message body sent from our HelioHost backend (only on user-initiated OTP verification, Pro purchase/key notice, or 2nd-device authorization alert when configured on the server).</td>
+              <td>Deliver server-sent OTP codes, Product Key notices, and owner authorization alert emails.</td>
             </tr>
             <tr>
-              <td><strong>AwardSpace Hosting</strong><br />(<code>braeysabelsoft.getenjoyment.net</code>)</td>
+              <td><strong>Google Apps Script Email Relay</strong><br /><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></td>
+              <td>Google (Developer Script)</td>
+              <td>Recipient email address, subject, and transactional message body (client-side fallback relay used when triggered by licensing flows for OTP codes, Product Keys, or 2nd-device alerts).</td>
+              <td>Deliver client-dispatched OTP codes, Product Keys, and owner authorization alert emails.</td>
+            </tr>
+            <tr>
+              <td><strong>HelioHost</strong><br />(<code>https://braeysabelsoft.helioho.st</code>)</td>
               <td>Third-Party Web Host (Developer Backend)</td>
-              <td>Hashed device signature, device model, user email (when provided), Play purchase token, Product Key, OTP, and standard HTTP request metadata (startup sync &amp; licensing actions).</td>
-              <td>15-day trial tracking, Pro license activation, 2-device enforcement, and revocation.</td>
+              <td>Hashed device signature, device model, user email (when provided), Play purchase token, Product Key, OTP, and standard HTTP request metadata (startup/resume sync &amp; licensing actions).</td>
+              <td>15-day trial tracking, Pro license activation, Google Play purchase verification, 2-device enforcement, and revocation.</td>
             </tr>
             <tr>
               <td><strong>Open-Meteo</strong><br /><a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener noreferrer">Terms &amp; Privacy</a></td>
@@ -630,7 +636,7 @@
           <strong>OTP Verification Codes:</strong> Temporary server OTP files expire after 5 minutes and are deleted upon successful verification, expiration check, or 5 failed attempts.
         </li>
         <li>
-          <strong>Licensing &amp; Trial Records:</strong> Device signatures, trial timestamps, and Pro license records (including associated email addresses and purchase tokens) are retained on our licensing server for as long as needed to honor lifetime Pro entitlements, support 2-device activation/restoration, and prevent repeat 15-day trials. If an original owner clicks <strong>NO</strong> on a second-device authorization email, that second device signature and secondary email are removed from the license record.
+          <strong>Licensing &amp; Trial Records:</strong> Device signatures, installation and trial timestamps, and Pro license records (including associated email addresses and purchase tokens) are retained on our licensing server for as long as needed to honor lifetime Pro entitlements, support 2-device activation/restoration, and prevent repeat 15-day trials. If an original owner clicks <strong>NO</strong> on a second-device authorization email, that second device signature and secondary email are removed from the license record.
         </li>
       </ul>
       <p>
@@ -645,10 +651,10 @@
         We implement practical technical safeguards in NERBITA Launcher, including:
       </p>
       <ul>
-        <li>HTTPS encryption by default for network traffic (<code>usesCleartextTraffic="false"</code> globally, with HTTPS used for Open-Meteo, BigDataCloud, Google Play, Google Apps Script, and our primary licensing endpoint).</li>
+        <li>HTTPS encryption by default for network traffic (<code>usesCleartextTraffic="false"</code> globally, with HTTPS used for our HelioHost licensing backend at <code>https://braeysabelsoft.helioho.st</code>, Brevo Transactional Email API, Google Play services, Google Apps Script, Open-Meteo, and BigDataCloud).</li>
         <li>One-way SHA-256 hashing of <code>ANDROID_ID</code> with an application namespace before generating device signatures.</li>
         <li>Local <code>PBKDF2WithHmacSHA256</code> hashing (100,000 iterations with random salt) and Android Keystore encryption for Lock Phone PINs, excluded from backups.</li>
-        <li>HMAC-SHA256 signing for local Pro vaults and one-click second-device authorization links.</li>
+        <li>HMAC-SHA256 signing for local Pro vaults and opaque token / signed links for one-click second-device authorization emails.</li>
         <li>Strict path-traversal, file-size, and compression-ratio validation when importing local <code>.ner</code> backup archives.</li>
         <li>Disabled Android Cloud Auto Backup (<code>allowBackup="false"</code>) so app-private files are not automatically copied to external cloud backups.</li>
       </ul>
@@ -686,7 +692,7 @@
       <p>
         <strong>Changes to This Policy:</strong> We may update this Privacy Policy from time to time to reflect changes in NERBITA Launcher's features, third-party integrations, or legal requirements. Any updates will be published at this URL with a revised Effective Date:
         <br />
-        <a href="https://braeysabelsoft.getenjoyment.net/Nerbita_launcher/Nerbita_privacy.html">https://braeysabelsoft.getenjoyment.net/Nerbita_launcher/Nerbita_privacy.html</a>
+        <a href="https://braeysabelsoft.github.io/nerbita-privacy/Nerbita_privacy.html">https://braeysabelsoft.github.io/nerbita-privacy/Nerbita_privacy.html</a>
       </p>
       <p>
         <strong>Contact Us:</strong> If you have questions about this Privacy Policy, NERBITA Launcher's data practices, or would like to submit a data access or deletion request, please contact:
